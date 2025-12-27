@@ -1,0 +1,5 @@
+/module_modules
+.env
+*.md
+*.pdf
+.git
